@@ -1,5 +1,5 @@
 ---
-summary: "Explore PhD studentships, student projects and research opportunities with the University of Birmingham Virtual Reality Lab."
+summary: "Explore fellowships, PhD studentships, student projects and summer research opportunities at the University of Birmingham Virtual Reality Lab."
 title: Opportunities
 date: 2022-10-24
 
@@ -13,6 +13,27 @@ sections:
         # Projects and Opportunities
 
         The VR Lab welcomes students, researchers and collaborators who want to explore virtual, augmented and mixed reality through experimental research, technical development, creative practice and public engagement.
+
+        ## ESRC Postdoctoral Fellowships 2027
+
+        The University of Birmingham is an eligible host for ESRC Postdoctoral Fellowships offered through the Midlands Graduate School Doctoral Training Partnership. The fellowships start on **1 October 2027** and run for nine months full-time or the part-time equivalent. They support researchers in consolidating work from their PhD through publications, networks and skills development. At least half of the fellowship activities must be within the social sciences.
+
+        Applicants must have undertaken their PhD at a UK research organisation, passed their viva by the full application deadline and received their degree by the fellowship start date. The call sets a 12-month limit on active postdoctoral experience at full-time equivalent, measured from the viva to the full application deadline, with allowances for career breaks.
+
+        Identify an accredited pathway and a named mentor, and secure support from the relevant school or department. **Submit an expression of interest and CV by noon UK time on Monday 4 January 2027.** Birmingham reviews expressions of interest through an internal selection process. Invited applicants must submit their full proposal by **23:59 UK time on 23 March 2027**.
+
+        [Full eligibility criteria and expression of interest form](https://warwick.ac.uk/fac/cross_fac/mgsdtp/postdocfellowships/) · [Birmingham pathway contacts](https://warwick.ac.uk/fac/cross_fac/mgsdtp/about/contacts/pathwaycontacts/)
+
+        ## Birmingham Summer Research Programme 2027
+
+        Dr Massimiliano Di Luca leads two VR Lab projects in the School of Psychology’s seven-week summer research programme, normally starting **21 June 2027**. Students will gain experience in designing experiments, testing participants and analysing data.
+
+        - **Hands or controllers? Learning to type in virtual reality.** Compare hand tracking and controller pointing to see how typing speed, accuracy and perceived workload change with practice.
+        - **Can your eyes change what you feel? Touch illusions in virtual reality.** Test whether a surface’s appearance changes how rough it feels when vibration feedback is held constant.
+
+        **Application deadlines are 15 February 2027 (first round) and 15 March 2027 (second round).** Places in the second round depend on project availability. Earlier deadlines apply to nominations from partner institutions.
+
+        [Project descriptions and prerequisites](https://www.birmingham.ac.uk/study/international/summer-research/psychology) · [Entry requirements](https://www.birmingham.ac.uk/study/international/summer-research/entry-requirements) · [Dates and fees](https://www.birmingham.ac.uk/study/international/summer-research/dates-fees) · [How to apply](https://www.birmingham.ac.uk/study/international/summer-research/how-to-apply)
 
         ## PhD positions
 
